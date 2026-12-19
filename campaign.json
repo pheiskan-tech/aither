@@ -1,0 +1,276 @@
+{
+  "tracks": [
+    "Kränä / Vol",
+    "Holgomot / Teknokratia",
+    "Aither / psionismi",
+    "Syvert / murha",
+    "Eudaimonia / Uriel",
+    "Theleman torni",
+    "Ylva / Mai"
+  ],
+  "events": [
+    {
+      "day": 0,
+      "track": 3,
+      "title": "Salainen suuri tapaus",
+      "detail": "Syvert vetäytyy tutkimaan salaista tapausta; Rigel huolissaan.",
+      "status": "havainto",
+      "source": "Prologi"
+    },
+    {
+      "day": 1,
+      "track": 0,
+      "title": "Frohwaltien toimeksianto",
+      "detail": "Volin seuraajat etsivät kadonnutta Dorshak Kränää.",
+      "status": "havainto",
+      "source": "Kränä, päivä 1"
+    },
+    {
+      "day": 2,
+      "track": 0,
+      "title": "Testamentti löytyy",
+      "detail": "Kassakaapista testamentti ja sormus. Väärennös ja tappajat käyttäjän muistikuvaa, eivät tässä varmistettuja.",
+      "status": "muistikuva",
+      "source": "Kränä, päivä 2"
+    },
+    {
+      "day": 1,
+      "track": 1,
+      "title": "Kadonneet ja murhat",
+      "detail": "Holgomot kertoo kolmesta surmasta, myös Johanni Hyisharjosta.",
+      "status": "kerrottu",
+      "source": "Holgomot, päivä 1"
+    },
+    {
+      "day": 3,
+      "track": 1,
+      "title": "Subjekti 000103",
+      "detail": "Kaulassa arpi, käsivarressa numero 000103.",
+      "status": "havainto",
+      "source": "Holgomot, päivä 3"
+    },
+    {
+      "day": 4,
+      "track": 1,
+      "title": "Seurue kaapataan",
+      "detail": "Vihreä pilvi vie tajunnan.",
+      "status": "havainto",
+      "source": "Holgomot, päivä 4"
+    },
+    {
+      "day": 12,
+      "track": 3,
+      "title": "Syvert murhataan",
+      "detail": "Rigelin mukaan katoamisen 8. päivänä; sijoitus akselilla laskennallinen.",
+      "status": "kerrottu",
+      "source": "Päivä 37, Rigel"
+    },
+    {
+      "day": 35,
+      "track": 1,
+      "title": "Laboratorio ja pako",
+      "detail": "Noin 30 päiväkiertoa tajuttomana. Amornkul 00382, Mai 00383. Stefanius uhkaa Teknokratian kostolla.",
+      "status": "havainto",
+      "source": "Päiväkierto 35?"
+    },
+    {
+      "day": 35,
+      "track": 2,
+      "title": "Ylvan Aither-kohtaus",
+      "detail": "Tunne vastaanottimen aukeamisesta ja jonkun tuskasta.",
+      "status": "havainto",
+      "source": "Päiväkierto 35?"
+    },
+    {
+      "day": 37,
+      "track": 6,
+      "title": "Main kirous",
+      "detail": "Juiblexin kosketus; muodonmuutosuhka.",
+      "status": "kerrottu",
+      "source": "Päivä 37"
+    },
+    {
+      "day": 37,
+      "track": 5,
+      "title": "Sisäänkäynti Taaleritörmän alla",
+      "detail": "Pullon entiteetti kertoo mahdollisesta sisäänkäynnistä.",
+      "status": "kerrottu",
+      "source": "Päivä 37"
+    },
+    {
+      "day": 37,
+      "track": 2,
+      "title": "Aither ja pallosymboli",
+      "detail": "Kuollut mies, seinillä Aither ja pallosymboleja.",
+      "status": "havainto",
+      "source": "Päivä 37"
+    },
+    {
+      "day": 37,
+      "track": 1,
+      "title": "Subjekti 338",
+      "detail": "Psionistilukko vaatii subjektin likvidointia tai tuomista. Holgomot-tulkinta ja viikon määräaika käyttäjän muistikuvaa.",
+      "status": "havainto",
+      "source": "Päivä 37"
+    },
+    {
+      "day": 37,
+      "track": 0,
+      "title": "Kääpiötauti",
+      "detail": "Voormannin nousu karanteenissa. Karmiinin punainen resurssikilta tutkii. Vol-yhteys ja biologinen ase eivät tässä varmistu.",
+      "status": "havainto",
+      "source": "Päivä 37"
+    },
+    {
+      "day": 37,
+      "track": 3,
+      "title": "Murhatutkinta alkaa",
+      "detail": "Rigel palkkaa seurueen. Virallinen kuolinsyy kaatuminen; TPV vei aineiston. Neljä merkkiä pöydän alla.",
+      "status": "havainto",
+      "source": "Päivä 37"
+    },
+    {
+      "day": 38,
+      "track": 3,
+      "title": "Minotauri ja portaali",
+      "detail": "Past Life -loitsu näyttää murhaajan ja sormusten viennin.",
+      "status": "havainto",
+      "source": "Päivä 38"
+    },
+    {
+      "day": 38,
+      "track": 2,
+      "title": "Skoliosin päiväkirja",
+      "detail": "Aitherin avunpyynnöt, marsalkan suunnitelma ja psioniset kokeet. Vuosiluvuissa ristiriita 2986/3985.",
+      "status": "kerrottu",
+      "source": "Päivä 38, päiväkirjaotteet"
+    },
+    {
+      "day": 38,
+      "track": 6,
+      "title": "Main kirous poistetaan",
+      "detail": "Alitheia poistaa kirouksen.",
+      "status": "havainto",
+      "source": "Päivä 38"
+    },
+    {
+      "day": 39,
+      "track": 3,
+      "title": "Hiddukelin kätkö",
+      "detail": "Kronometri ja Abaian Odaliskin sauva löytyvät patsaasta.",
+      "status": "havainto",
+      "source": "Päivä 39"
+    },
+    {
+      "day": 39,
+      "track": 4,
+      "title": "Kaksi toimeksiantoa",
+      "detail": "Prawnik vaatii Urielin seurantaa; Stefanus Krall etsii Eudaimoniaa.",
+      "status": "havainto",
+      "source": "Päivä 39"
+    },
+    {
+      "day": 40,
+      "track": 4,
+      "title": "Eufenian lipas",
+      "detail": "Eudaimonian kello; Eudaimonia oli menossa tapaamaan Seitsemättä Urielia.",
+      "status": "kerrottu",
+      "source": "Päivä 40"
+    },
+    {
+      "day": 40,
+      "track": 4,
+      "title": "Mephitit etsintätöihin",
+      "detail": "Leväperse ja Svimba etsivät Holgomothia ja Seitsemättä Urielia.",
+      "status": "havainto",
+      "source": "Päivä 40"
+    },
+    {
+      "day": 40,
+      "track": 2,
+      "title": "Hypnoosi epäonnistuu",
+      "detail": "Aither-potilas ei ole tajunnallisesti tavoitettavissa.",
+      "status": "havainto",
+      "source": "Päivä 40"
+    },
+    {
+      "day": 41,
+      "track": 5,
+      "title": "Eudaimonian kello osoittaa tornia",
+      "detail": "Nordom tunnistaa kellon tekijät; paikannus johtaa Theleman torniin.",
+      "status": "havainto",
+      "source": "Päivä 41"
+    },
+    {
+      "day": 41,
+      "track": 6,
+      "title": "Ylva vanhenee 30 vuotta",
+      "detail": "Kronometrin sisällä Ylva luovuttaa aikaa vanhemmalle itselleen ja oppii sammuttamaan koneen.",
+      "status": "havainto",
+      "source": "Päivä 41"
+    },
+    {
+      "day": 41,
+      "track": 3,
+      "title": "Syvertin viisi minuuttia",
+      "detail": "Syvert kertoo murhan todennäköisestä Aither-yhteydestä ja Hiddukelista.",
+      "status": "kerrottu",
+      "source": "Päivä 41"
+    },
+    {
+      "day": 41,
+      "track": 5,
+      "title": "Tornin avain",
+      "detail": "Syvert kertoo reitin varjokansan salien kautta; oven avaa Theleman suvun käsi.",
+      "status": "kerrottu",
+      "source": "Päivä 41"
+    }
+  ],
+  "quests": [
+    [
+      "Theleman torni",
+      "Seuraavaksi",
+      "Selvitä Theleman Tritoniuksen yhteistyöhalu ja reitti Taaleritörmän alle. Eudaimonian kello ja Syvertin tieto tukevat samaa kohdetta."
+    ],
+    [
+      "Holgomot",
+      "Kiireellinen",
+      "Tarkista subjektin 338 henkilöllisyys ja määräaika. Odota tai seuraa mephittien etsintää; älä oleta tappokäskyä luotettavaksi."
+    ],
+    [
+      "Syvert",
+      "Avoin",
+      "Selvitä Levantiksen ja Kommerzait-Raustin toimeksiantaja, viedyt kirjat ja sormukset. Kysy Vrookhaumilta kronometristä."
+    ],
+    [
+      "Eudaimonia / Uriel",
+      "Aikaraja",
+      "Prawnik odottaa raporttia 2–3 viikon päästä päivästä 39 (noin 53–60, jos päivät jatkuvat samoin). Etsi Eudaimoniaa kellon ja Urielin kautta."
+    ],
+    [
+      "Kääpiötauti",
+      "Avoin",
+      "Selvitä Luukäden havainnot, resurssikillan rooli ja Vol-yhteyden näyttö."
+    ],
+    [
+      "Aither",
+      "Avoin",
+      "Selvitä pallosymboli, kaupungin pimennys ja Skoliosin päiväkirjan yhteys Teknokratiaan."
+    ],
+    [
+      "Ylvan ikä",
+      "Avoin",
+      "Vrookhaum ja kronometri ovat suorin tutkimuslinja. Haltioittavan peilin vaikutus ikään ei ole varmistunut."
+    ],
+    [
+      "Main kirous",
+      "Ratkaistu",
+      "Alitheia poisti kirouksen päivänä 38."
+    ],
+    [
+      "Kränä",
+      "Tehtävä suoritettu",
+      "Testamentti löydetty; seuraukset voivat jatkua."
+    ]
+  ]
+}
